@@ -12,6 +12,7 @@ This project is a full C# decompilation of the installed patched `Launcher.exe`,
 
 ## Included fixes
 
+- Fix for Virtual Display Adapters. Currently tested via creating a virtual adapter, so not sure how will work in real environments as VR headsets and such. Initial testing worked ok. 
 - Normal launcher startup no longer unconditionally saves and rewrites the user's configuration.
 - The launcher's VSync choice is saved to both `SystemSettings.UseVSync` and `[VSync] Enabled`.
 - Selecting a graphics preset copies that preset's `MaxShadowResolution` into the user engine config.
